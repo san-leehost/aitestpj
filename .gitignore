@@ -1,0 +1,10 @@
+# Data files
+tasks.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE settings
+.vscode/
+.idea/
